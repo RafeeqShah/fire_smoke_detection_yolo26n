@@ -1,4 +1,0 @@
-ultralytics
-gradio
-matplotlib
-pandas
