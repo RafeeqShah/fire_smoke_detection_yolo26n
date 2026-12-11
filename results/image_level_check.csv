@@ -1,0 +1,4 @@
+Confidence,Fire images detected (%),Smoke images detected (%),False alarms on images with no fire/smoke (%),Alert precision (%)
+0.25,93.0,92.5,1.8,98.3
+0.35,88.5,86.2,1.0,98.9
+0.5,70.6,73.4,0.2,99.8
