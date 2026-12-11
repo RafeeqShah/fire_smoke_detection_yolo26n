@@ -4,8 +4,8 @@ Fine-tuned YOLO26n (Ultralytics) that detects **fire** and **smoke** in images a
 
 **Author:** Rafeeq Shah
 
-- GitHub: https://github.com/RafeeqShah/fire-smoke-detection-yolo26
-- Hugging Face Space: add your Hugging Face Space link here
+#- GitHub: https://github.com/RafeeqShah/fire-smoke-detection-yolo26
+#- Hugging Face Space: add your Hugging Face Space link here
 
 ## Dataset
 Smoke-Fire-Detection-YOLO on Kaggle (`sayedgamal99/smoke-fire-detection-yolo`), based on the D-Fire dataset: YOLO-format images with classes 0 = smoke, 1 = fire. It also contains images without any fire or smoke, which helps reduce false alarms.
